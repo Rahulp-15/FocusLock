@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle track ring -->
+    <path
+        android:pathData="M54,23 A31,31 0 1,1 53.99,23 Z"
+        android:strokeWidth="4.5"
+        android:strokeColor="#222C4D"
+        android:fillColor="#00000000" />
+
+    <!-- Glowing indigo-to-cyan focus progress arc (approx 75% sweep) -->
+    <path
+        android:pathData="M54,23 A31,31 0 1,1 27.15,69.5"
+        android:strokeWidth="4.8"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="24"
+                android:startY="24"
+                android:endX="84"
+                android:endY="84"
+                android:startColor="#22D3EE"
+                android:centerColor="#6366F1"
+                android:endColor="#818CF8" />
+        </aapt:attr>
+    </path>
+
+    <!-- Padlock shackle -->
+    <path
+        android:pathData="M45,49 V43.5 A9,9 0 0,1 63,43.5 V49"
+        android:strokeWidth="3.8"
+        android:strokeLineCap="round"
+        android:strokeColor="#E2E8F0"
+        android:fillColor="#00000000" />
+
+    <!-- Padlock body -->
+    <path
+        android:pathData="M41,49 H67 A3.5,3.5 0 0,1 70.5,52.5 V65.5 A3.5,3.5 0 0,1 67,69 H41 A3.5,3.5 0 0,1 37.5,65.5 V52.5 A3.5,3.5 0 0,1 41,49 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="38"
+                android:startY="49"
+                android:endX="70"
+                android:endY="69"
+                android:startColor="#F8FAFC"
+                android:endColor="#CBD5E1" />
+        </aapt:attr>
+    </path>
+
+    <!-- Keyhole accent -->
+    <path
+        android:pathData="M54,55.5 A2.5,2.5 0 1,1 53.99,55.5 Z"
+        android:fillColor="#0F172A" />
+    <path
+        android:pathData="M52.8,57.5 H55.2 L55.8,63 H52.2 Z"
+        android:fillColor="#0F172A" />
+
+    <!-- Cyan indicator dot at arc tip -->
+    <path
+        android:pathData="M27.15,69.5 m-3.2,0 a3.2,3.2 0 1,0 6.4,0 a3.2,3.2 0 1,0 -6.4,0"
+        android:fillColor="#22D3EE" />
+</vector>

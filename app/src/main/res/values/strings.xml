@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Focus Lock</string>
+    <string name="a11y_description">Focus Lock uses this to detect which app is open and send you back to the lock screen while your timer is running. It does not read screen content.</string>
+</resources>
